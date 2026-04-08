@@ -1,5 +1,4 @@
 #!/bin/bash
-set -e
 
 echo "=== Verifying GitHub Pages Site Accessibility ==="
 
